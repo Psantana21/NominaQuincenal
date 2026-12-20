@@ -54,13 +54,13 @@ Aplicar los conocimientos adquiridos en programación mediante el desarrollo de 
 
 En esta pantalla se visualizan los empleados registrados, sus respectivos cargos y salarios netos.
 
-![Registro de empleados](Capturas/Nomina-Resultado.webp)
+![Registro de empleados](capturas/Nomina%20-%20Resultado.PNG)
 
 ### Resumen de nómina
 
 El sistema presenta la cantidad de empleados registrados, el salario bruto acumulado, las deducciones y el salario neto total.
 
-![Resumen de nómina](Capturas/Nomina-Resumen.PNG)
+![Resumen de nómina](capturas/Nomina%20-%20Resumen.PNG)
 
 ## 📊 Resultados de las pruebas
 
